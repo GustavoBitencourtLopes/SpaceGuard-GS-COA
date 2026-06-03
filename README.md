@@ -1,1 +1,0 @@
-# SpaceGuard-GS-COA
